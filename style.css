@@ -1,0 +1,173 @@
+/* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f6f2f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    padding: 20px;
+}
+
+/* Profile Card Styles */
+.profile-card {
+    background-color: #ffffff;
+    width: 350px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    text-align: center;
+    padding: 20px;
+    border: 5px solid #4e73df; /* Garis tepi biru */
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Menjaga konten tetap di tengah */
+}
+
+.profile-card:hover {
+    transform: scale(1.05);
+}
+
+.profile-image {
+    width: 120px; /* Ukuran gambar */
+    height: 120px; /* Ukuran gambar */
+    overflow: hidden;
+    border-radius: 50%; /* Bentuk gambar bulat */
+    background-color: #ffdfdf; /* Latar belakang pink muda */
+    margin-bottom: 20px;
+    border: 5px solid #4e73df; /* Garis tepi biru */
+    display: flex;
+    justify-content: center; /* Menjaga gambar tetap berada di tengah secara horizontal */
+    align-items: center; /* Menjaga gambar tetap berada di tengah secara vertikal */
+}
+
+.profile-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Agar gambar tidak terdistorsi */
+}
+
+/* Profile Info */
+.profile-info h2 {
+    font-size: 1.8rem;
+    color: #333;
+    margin-bottom: 10px;
+    font-weight: bold; /* Membuat nama tebal */
+}
+
+.profile-info p {
+    font-size: 1.1rem;
+    color: #555;
+    margin-bottom: 10px;
+    font-weight: bold; /* Membuat deskripsi tebal */
+}
+
+.profile-info .description {
+    font-size: 1.2rem;
+    font-style: italic;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+/* Button Container */
+.button-container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 100%; /* Ensure buttons stretch across */
+    margin-bottom: 20px;
+}
+
+.button {
+    text-decoration: none;
+    background-color: #ff77b6;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 25px;
+    margin: 0 auto; /* Centers buttons horizontally */
+    width: 90%; /* Makes buttons stretch across */
+    transition: background-color 0.3s ease;
+    text-align: center;
+}
+
+.button:hover {
+    background-color: #ff4a9d;
+}
+
+/* Line Separator below "Tentang Saya" */
+.separator {
+    width: 100%;
+    height: 2px;
+    background-color: #ddd; /* Warna garis */
+    margin: 20px 0;
+}
+
+.section {
+    display: none;
+    padding: 20px;
+    background-color: #fafafa;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    margin-top: 20px;
+}
+
+/* Show sections based on the radio button clicked */
+input[type="radio"] {
+    display: none;
+}
+
+#portfolio-btn:checked ~ .section#portfolio,
+#contact-btn:checked ~ .section#contact,
+#about-btn:checked ~ .section#about {
+    display: block;
+}
+
+/* Social Links */
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    width: 100%; /* Ensure the social buttons are aligned */
+}
+
+.social-button {
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 25px;
+    color: white;
+    font-size: 1rem;
+    transition: background-color 0.3s ease;
+    flex-grow: 1; /* Allow social buttons to stretch across */
+    text-align: center;
+}
+
+.github {
+    background-color: #4078c0;
+}
+
+.github:hover {
+    background-color: #355f9b;
+}
+
+.instagram {
+    background-color: #e1306c;
+}
+
+.instagram:hover {
+    background-color: #c12b5c;
+}
+
+.linkedin {
+    background-color: #0077b5; /* LinkedIn Biru */
+}
+
+.linkedin:hover {
+    background-color: #005f8f;
+}
+
